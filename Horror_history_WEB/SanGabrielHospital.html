@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>San Gabriel Hospital</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0f14;
+    color: #d6d6d6;
+    margin: 0;
+    transition: 1s;
+}
+header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+h1 { color: #9bd1ff; }
+section {
+    padding: 20px;
+    border-bottom: 1px solid #222;
+    border-radius: 6px;
+    margin: 10px;
+    background: rgba(255,255,255,0.05);
+    transition: 1s;
+}
+.hidden { color: #444; display:none; }
+.warning { color: #ff4d4d; }
+img { width: 100%; max-height: 300px; object-fit: cover; opacity: 0.85; border-radius: 6px; }
+.glitch { color: #fff; animation: glitch 1s infinite; }
+@keyframes glitch {0%{opacity:1;}50%{opacity:0.3;}100%{opacity:1;}}
+/* CHAT */
+#whatsappBtn {
+    position: fixed; bottom: 20px; right: 20px;
+    background: #ff3b3b; color: white;
+    padding: 20px; border-radius: 50%; cursor: pointer;
+    font-size: 24px; box-shadow: 0 0 15px rgba(255,59,59,0.8);
+    animation: pulse 1.5s infinite; z-index:1000;
+}
+@keyframes pulse {0%{transform:scale(1);}50%{transform:scale(1.2);}100%{transform:scale(1);}}
+#chat { position: fixed; bottom: 80px; right: 20px; width: 280px; background:white; display:none; padding:10px; border-radius:10px;}
+#messages { max-height:200px; overflow:auto; font-size:13px; }
+/* EFFECTS */
+.blood { position:fixed; width:100%; height:100%; background: radial-gradient(circle, rgba(120,0,0,0.5), transparent); }
+.chaos section { transform: rotate(1deg); background: #1a1a1a; color:#ccc;}
+.horror { background:black !important; color:red !important; }
+/* HIDDEN MESSAGES */
+.hiddenMsg {
+    position: fixed; top: 20%; left: 50%;
+    transform: translateX(-50%);
+    color: red; font-size: 20px; display: none;
+    animation: fade 3s; z-index: 999;
+}
+@keyframes fade {0%{opacity:0;}50%{opacity:1;}100%{opacity:0;}}
+</style>
+</head>
+
+<body>
+
+<header>
+<head>
+<meta charset="UTF-8">
+<title>Imagen y texto centrados</title>
+<style>
+  .contenedor {
+    display: flex;               /* Coloca elementos en fila */
+    justify-content: center;     /* Centrado horizontal del conjunto */
+    align-items: center;         /* Alinea verticalmente imagen y texto */
+    gap: 20px;                   /* Espacio entre imagen y texto */
+    height: 30vh;               /* Altura total de la ventana */
+  }
+
+  .contenedor img {
+    width: 100px;                /* Ajusta tamaño de la imagen */
+    height: auto;
+  }
+
+  .contenedor p {
+    font-size: 20px;             /* Tamaño del texto */
+    margin: 0;                   /* Quita margen por defecto */
+  }
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+  <img src="logo_hospital.png" alt="logo_hospital.png">
+  <h1>San Gabriel Hospital</h1>
+<div><p><i>“Committed to life… until the end.”</i></p></div>
+</div>
+
+<section>
+<h2>Welcome</h2>
+
+<p>For over 30 years, San Gabriel Hospital has provided high-quality medical care, becoming a symbol of trust and recovery for thousands of patients and families. The institution prides itself on advanced technology, experienced professionals, and an environment designed to promote healing.</p>
+
+<p>Your recovery is always our priority. Every patient is monitored, every detail recorded, and every improvement celebrated. However, some cases have raised quiet concerns among internal staff.</p>
+
+<p>Some patients do not complete their treatment. Some are discharged without records. Others simply disappear from the system entirely.</p>
+
+<p class="hidden">Some patients do not need to finish their treatment.</p>
+</section>
+
+<section>
+    <h2>Medical Staff</h2>
+    <p>San Gabriel Hospital prides itself on its dedicated medical team. Doctors and nurses work tirelessly to ensure patient well-being, especially during critical hours of the night.</p>
+<head>
+<style>
+  .contenedor-general {
+    display: flex;
+    justify-content: center;  /* Centra el bloque horizontalmente */
+    align-items: center;      /* Centra verticalmente en la ventana */
+    height: 100vh;            /* Altura total de la ventana */
+    margin: 0;
+    font-family: Arial, sans-serif;    /* Centra todo horizontalmente en la página */
+    
+  }
+
+  .imagen-con-titulo {
+    text-align: center;          /* Centra el título sobre la imagen */
+  }
+
+  .imagen-con-titulo img {
+    width: 150px;                /* Tamaño de la imagen */
+    height: auto;
+    display: inline;
+    image-align: left;
+    margin-top: 5px;
+  }
+
+  .texto-derecha {
+    display: inline;
+    position: absolute
+    top: 50%; left: 50%; transform: translate(-50%, -50%)
+    font-size: 18px;             /* Tamaño del texto */
+    max-width: 400px;            /* Ancho máximo del texto */
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 20px;
+  }
+</style>
+</head>
+
+<body>
+<div class="Nurse">
+  <div class="imagen-con-titulo">
+    <h3>Nurse Lucía Herrera</h3>
+    <img src="ruta_de_tu_imagen.png" alt="user avatar">
+  </div>
+  <div class="texto-derecha">
+    <p>Known for her calm demeanor and unwavering presence, Lucía Herrera has been part of the night shift for years. She rarely speaks, but her actions are described as precise and efficient.</p>
+  <p>Colleagues report that she is always nearby when alarms stop suddenly. Security logs show her moving between rooms at hours when no activity should be recorded.</p>
+  <p>Some nurses have claimed that she enters patient rooms without logging her presence in the system.</p>
+</div>
+
+    <p class="hidden">She watches them breathe. She waits until they don’t.</p>´
+</section>
+
+<section>
+<h2>Testimonials</h2>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/50?img=12" alt="user avatar">
+<p><b>@patient01</b>: “I was recovering… someone watched me all night.”</p>
+</div>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/50?img=15" alt="user avatar">
+<p><b>@nightwatcher</b>: “I felt a cold hand, but there was no one there.”</p>
+</div>
+
+<div class="testimonial">
+<img src="https://i.pravatar.cc/50?img=18" alt="user avatar">
+<p><b>@silentvoice</b>: “I heard: ‘You don’t need it anymore’… and everything went dark.”</p>
+</div>
+
+<p class="hidden">“She smiles when vital signs drop.”</p>
+
+<style>
+.testimonial {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.testimonial img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+    border: 2px solid #ff3b3b;
+}
+.testimonial p {
+    margin: 0;
+    font-size: 14px;
+}
+</style>
+</section>
+
+<section>
+    <h2>News</h2>
+    <p>Recent reports show a significant increase in successful organ transplants. Many critically ill patients have experienced sudden and unexplained recoveries.</p>
+    <p>At the same time, hospital records indicate a rise in deaths among stable patients, particularly during late-night hours.</p>
+    <p>Administrative staff have noted inconsistencies in patient documentation, especially between 2:00 AM and 4:00 AM.</p>
+    <p class="hidden warning">Stable patients → deceased within minutes of last recorded improvement.</p>
+</section>
+
+<section>
+<h2>Internal Files</h2>
+<p class="warning">[PARTIAL ACCESS]</p>
+    <p>Case reports indicate multiple instances of premature organ extraction before official time of death.</p>
+    <p>Witness accounts consistently mention the same individual present during these incidents.</p>
+    <p>Attempts to file formal complaints have been denied or removed from the system.</p>
+    <p class="hidden">"Do not interfere. She believes she is saving them."</p>
+</section>
+
+<section>
+    <h2>Leaked Messages</h2>
+    <p>"Don't leave stable patients alone during night shift."</p>
+    <p>"She decides who is needed and who is not."</p>
+    <p>"She says she can hear something calling them."</p>
+    <p>"No one stops her because the results are 'positive'."</p>
+    <p class="glitch">"THEY DON'T NEED THEM ANYMORE"</p>
+</section>
+
+<section>
+    <head>
+<style>
+.contenedor-general {
+    display: flex;
+    justify-content: center;  /* Centra el bloque horizontalmente */
+    align-items: center;      /* Centra verticalmente en la ventana */
+    height: 100vh;            /* Altura total de la ventana */
+    margin: 0;
+    font-family: Arial, sans-serif;    /* Centra todo horizontalmente en la página */
+    
+  }
+
+  .imagen-con-titulo {
+    text-align: center;          /* Centra el título sobre la imagen */
+  }
+
+  .imagen-con-titulo img {
+    width: 150px;                /* Tamaño de la imagen */
+    height: auto;
+    display: inline;
+    image-align: left;
+    margin-top: 5px;
+  }
+
+  .texto-derecha {
+    display: inline;
+    position: absolute
+    top: 50%; left: 50%; transform: translate(-50%, -50%)
+    font-size: 18px;             /* Tamaño del texto */
+    max-width: 400px;            /* Ancho máximo del texto */
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+</style>
+</head>
+
+
+<body>
+<div class="Nurse">
+  <div class="imagen-con-titulo">
+   <h2 class="warning">Final Record</h2>
+     <img src="enfermera_perturbadora.png" alt="user avatar">
+  </div>
+
+  <div class="texto-derecha">
+    <p>Nurse Lucía Herrera</p>
+    <p>Status: Active</p>
+    <p>Location: Recovery Area</p>
+    <p>No disciplinary actions recorded.</p>
+    <p>Authorization level: unrestricted.</p>
+    <p class="glitch">If you are recovering...</p>
+    <p class="glitch">you have already been selected.</p>
+</section>
+    
+    
+
+<section style="text-align:center;">
+<h2>Location</h2>
+
+<img src="hospital.png" class="hospital-img">
+
+<p>“Some places heal… others decide who shouldn’t.”</p>
+
+<p>📞 555-123-4567</p>
+<p>📞 555-987-6543</p>
+<p>📞 555-000-1111</p>
+
+<p>🌐 Facebook | Instagram | TikTok</p>
+</section>
+
+<!-- CHAT -->
+<div id="whatsappBtn" onclick="toggleChat()">💬</div>
+<div id="chat">
+<div id="messages"><p><b>Lucía:</b> Are you feeling better?</p></div>
+<input type="text" id="input" placeholder="Type here..." onkeydown="reply(event)">
+</div>
+
+<!-- AUDIO -->
+<audio id="hospitalSound" src="https://www.fesliyanstudios.com/play-mp3/6671"></audio>
+<audio id="scream" src="https://www.fesliyanstudios.com/play-mp3/4388"></audio>
+
+<!-- HIDDEN MESSAGES -->
+<div id="welcomeMsg" class="hiddenMsg">They are watching you...</div>
+<div id="luciaMsg" class="hiddenMsg">Lucía knows your name...</div>
+<div id="testimonialMsg" class="hiddenMsg">You are not alone...</div>
+<div id="newsMsg" class="hiddenMsg">Do not look back...</div>
+<div id="finalMsg" class="hiddenMsg">Do not try to escape...</div>
+
+<script>
+// INTERACTIVE CHAT
+function reply(e){
+if(e.key==="Enter"){
+let input=document.getElementById("input");
+let msg=input.value;
+let chat=document.getElementById("messages");
+chat.innerHTML += "<p><b>You:</b> "+msg+"</p>";
+let responses=[
+"I am watching you.",
+"You shouldn’t be here.",
+"They have already chosen you.",
+"Silence is not safe.",
+"Are you getting better… or not?"
+];
+let r=responses[Math.floor(Math.random()*responses.length)];
+setTimeout(()=>{chat.innerHTML += "<p><b>Lucía:</b> "+r+"</p>";},1000);
+input.value="";
+}
+}
+
+// CHAT BUTTON
+function toggleChat(){
+let chat=document.getElementById("chat");
+chat.style.display = chat.style.display==="block"?"none":"block";
+}
+
+// SHOW HIDDEN MESSAGES
+function showMsg(id){
+let msg=document.getElementById(id);
+if(msg){msg.style.display="block"; setTimeout(()=>{msg.style.display="none";},3000);}
+}
+
+// SCROLL + EFFECTS
+window.addEventListener("scroll", function(){
+let scroll=window.scrollY;
+let height=document.body.scrollHeight;
+if(scroll>height*0.2){document.body.classList.add("chaos"); document.getElementById("hospitalSound").play();}
+if(scroll>height*0.6){
+document.body.classList.add("horror");
+let blood=document.createElement("div"); blood.className="blood"; document.body.appendChild(blood);
+document.getElementById("scream").play();
+showMsg("welcomeMsg"); showMsg("luciaMsg"); showMsg("testimonialMsg"); showMsg("newsMsg"); showMsg("finalMsg");
+setTimeout(()=>{document.body.innerHTML="<h1 style='color:red; text-align:center; margin-top:20%;'>SYSTEM ERROR: Critical Failure Detected</h1>";document.body.style.background="black";},4000);
+}
+});
+
+// RANDOM HIDDEN MESSAGES ON MOUSE MOVE
+document.addEventListener("mousemove", ()=>{
+let msgs=["welcomeMsg","luciaMsg","testimonialMsg","newsMsg","finalMsg"];
+let id=msgs[Math.floor(Math.random()*msgs.length)];
+showMsg(id);
+});
+
+// CLICK DETECTION
+document.addEventListener("click", ()=>{
+console.log("Lucía has noticed you...");
+});
+</script>
+</body>
+</html>
